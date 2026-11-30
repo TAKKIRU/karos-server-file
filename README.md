@@ -28,8 +28,7 @@
 
 | Пакет | Ссылка |
 |---|---|
-| Отдельные файлы эмулятора | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator) |
-| Полный архив эмулятора | [Google Drive](https://drive.google.com/file/d/1UgfJoFlVlX4c68zTyLmSjnpYD212pHJX/view?usp=drive_link) |
+| Отдельные файлы эмулятора | [GitHub Releases][(https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator)](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v3) |
 
 ### 🚀 Быстрый старт
 
@@ -129,8 +128,7 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 
 | Package | Link |
 |---|---|
-| Individual emulator files | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator) |
-| Full emulator archive | [Google Drive](https://drive.google.com/file/d/1UgfJoFlVlX4c68zTyLmSjnpYD212pHJX/view?usp=drive_link) |
+| Individual emulator files | [GitHub Releases][(https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator)](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v3) |
 
 ### 🚀 Quick Start
 
