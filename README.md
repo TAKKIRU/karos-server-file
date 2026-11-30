@@ -109,13 +109,7 @@ python -X utf8 tools/set_language.py en
 | 🎒 **Инвентарь и аукцион** | Объединение стопок, Shift+перетаскивание; особая сумка на 252 ячейки; **10 844** лота в комиссионке |
 | 🛡️ **Стабильность** | Атомарное сохранение `accounts.json` с бэкапом; ошибка пакета не кикает игрока; автоспасение при проваливании под карту |
 
-### 🧩 Karos Arena (опционально)
 
-`setup_client.bat` (`tools/arena_install.py`) может влить таблицы, карты и ресурсы клиента **Karos Arena** — только если у вас есть этот клиент, в сборку он не входит.
-
-```bash
-python -X utf8 tools/arena_install.py --revert   # откат
-```
 
 ### 🔮 Планы
 
@@ -216,13 +210,7 @@ Press **`F2`** in game to open the **GM panel**: respawn a map's boss, teleport 
 | 🎒 **Inventory & Auction** | Stack merging, Shift+drag split; 252-slot Special Bag; **10,844** auction listings |
 | 🛡️ **Stability** | Atomic `accounts.json` saves with backup; a bad packet no longer disconnects the player; auto-recovery from falling under the map |
 
-### 🧩 Karos Arena (optional)
 
-`setup_client.bat` (`tools/arena_install.py`) can merge **Karos Arena** client tables, maps, and resources. This only works if you own the Arena client; it is not included in the build.
-
-```bash
-python -X utf8 tools/arena_install.py --revert   # undo
-```
 
 ### 🔮 Roadmap
 
