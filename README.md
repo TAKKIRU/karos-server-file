@@ -28,7 +28,7 @@
 
 | Пакет | Ссылка |
 |---|---|
-| Последняя сборка (10.12.2026) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) — `karos_local_release_2026-12-10.zip` |
+| Последняя сборка (10.12.2026) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) |
 | Полный архив эмулятора | [Google Drive](https://drive.google.com/file/d/1T6kk2nGT5-hHxI9sE02ZVSPqN6w2tC_E/view?usp=sharing) |
 
 ### 🆕 Что нового (сборка 10.12.2026)
@@ -147,7 +147,7 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 
 | Package | Link |
 |---|---|
-| Latest build (2026-12-10) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) — `karos_local_release_2026-12-10.zip` |
+| Latest build (2026-12-10) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) |
 | Full emulator archive | [Google Drive](https://drive.google.com/file/d/1T6kk2nGT5-hHxI9sE02ZVSPqN6w2tC_E/view?usp=sharing) |
 
 ### 🆕 What's New (2026-12-10 build)
