@@ -2,8 +2,7 @@
 
 # ⚔️ Karos - Server Emulator
 
-**Сохраняем наследие. Воссоздаём игровой мир.**
-*Preserving the legacy. Rebuilding the experience.*
+
 
 ![status](https://img.shields.io/badge/progress-~90%25-brightgreen)
 ![languages](https://img.shields.io/badge/client%20languages-8-blue)
@@ -256,9 +255,5 @@ Remaining original features, bug fixes, server optimization, and GM panel expans
 
 <div align="center">
 
-**KAROS ONLINE SERVER EMULATOR**
-
-*Восстанавливаем оригинальную механику. Возвращаем игровой мир.*
-*Restoring the original mechanics. Bringing the world back to life.*
 
 </div>
