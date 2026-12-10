@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚔️ Karos Online — Server Emulator
+# ⚔️ Karos - Server Emulator
 
 **Сохраняем наследие. Воссоздаём игровой мир.**
 *Preserving the legacy. Rebuilding the experience.*
@@ -28,11 +28,13 @@
 
 | Пакет | Ссылка |
 |---|---|
-| Последняя сборка (06.12.2026) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) — `karos_local_release_2026-12-06_v7.zip` |
+| Последняя сборка (10.12.2026) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) — `karos_local_release_2026-12-10.zip` |
+| Полный архив эмулятора | [Google Drive](https://drive.google.com/file/d/1T6kk2nGT5-hHxI9sE02ZVSPqN6w2tC_E/view?usp=sharing) |
 
+### 🆕 Что нового (сборка 10.12.2026)
 
-### 🆕 Что нового (сборка 06.12.2026)
-
+- **10.12:** игра вдвоём — ссылка «Второе окно» в лаунчере, общие мобы и чат на карте, отряд и друзья; вылет «…LEGALLUSS._OB File Not Found» на Гипогее (модели теперь в сборке); перетаскивание вещей больше не меняет количества; откат зелий; истёкшие вещи и маунты; камни в «своих» гнёздах; новые «Подарки новичка» каждые 10 уровней; открываются ~470 коробок и «упакованных» вещей (составы событий GameXP 2012–2026); свитки перемещения в подземелья; мобы не лежат после возрождения; пульт F2 — все предметы игры без повторов, деревом по разделам, как в комиссионке.
+- **07.12:** название гильдии и расширение подвала; питомец идёт за персонажем; свиток возврата в прыжке и «Свиток возврата в Застава»; вход в Муравьиную пещеру; «Счастливый куб» с ключом; караты падают на землю, как в оригинале; установки инженера и «Провокация» паладина; МП вторых классов — по записям оригинала.
 - **Вылет «Отключение от сервера»** при входе в подземелье (Логово Гельменко, катакомбы Легалуса) исправлен: при 16 и больше взятых заданиях их список не помещался в один пакет.
 - **Питомцы:** сразу после высиживания питомец выглядит питомцем, а не яйцом. Мелиса принимает капсулы из магазина. Профессия выбирается на 3-м уровне. Навыки питомца действуют: крит, шанс выпадения, атака.
 - **Классы:** «Развить класс» работает на всех ступенях у всех 8 классов. ОЗ классов — по записям оригинала.
@@ -145,11 +147,13 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 
 | Package | Link |
 |---|---|
-| Latest build (2026-12-06) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) — `karos_local_release_2026-12-06_v7.zip` |
+| Latest build (2026-12-10) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/latest) — `karos_local_release_2026-12-10.zip` |
+| Full emulator archive | [Google Drive](https://drive.google.com/file/d/1T6kk2nGT5-hHxI9sE02ZVSPqN6w2tC_E/view?usp=sharing) |
 
+### 🆕 What's New (2026-12-10 build)
 
-### 🆕 What's New (2026-12-06 build)
-
+- **Dec 10:** two-player mode — a «Second window» link in the launcher, shared mobs and chat on a map, party and friends; the «…LEGALLUSS._OB File Not Found» crash in the Hypogeum (models are now in the build); dragging items no longer swaps stack counts; potion cooldowns; expired items and mounts; gems go into their own sockets; new Newbie Gifts every 10 levels; ~470 boxes and «packaged» items now open (GameXP event contents 2012–2026); dungeon teleport scrolls; mobs no longer respawn lying down; F2 panel lists every item without duplicates, grouped by type like the auction house.
+- **Dec 7:** guild name and guild storage expansion; the pet follows you; return scroll while jumping and the Return Scroll to Zastava; Ant Cave entrance; Lucky Cube with a key; karats drop on the ground like the original; Engineer installations and Paladin Provoke; second-class MP from original records.
 - **"Disconnected from server"** when entering a dungeon (Gelmenco's Den, Legalus catacombs) is fixed. With 16 or more active quests, the quest list didn't fit in a single packet.
 - **Pets:** a hatched pet now shows its own model instead of the egg. Melisa accepts capsules from the shop. A profession can be chosen at level 3. Pet skills now apply: crit, drop chance, attack.
 - **Classes:** "Advance class" works at every tier for all 8 classes. Class HP matches original records.
