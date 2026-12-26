@@ -24,7 +24,7 @@
 
 | Что                                             | Где                                                                                                                                     |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Сборка эмулятора — Emulator V7** (26.12.2026) | `karos_local_release_2026-12-26.zip` ](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
+| **Сборка эмулятора — Emulator V7** (26.12.2026) | [`karos_local_release_v7.2.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
 | **Полный клиент игры**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
 
 ### 🚀 Быстрый старт
@@ -120,7 +120,7 @@
 
 > **Важно после обновления:** опыта и карат с мобов будет меньше, а бег медленнее. В V6 по умолчанию стояли множители ×10, ×15 и ×2 — вернуть их можно на пульте F2, в разделе «Множители».
 
-Полный список — в [описании релиза Emulator V7](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_V7).
+Полный список — в [описании релиза Emulator V7](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7).
 
 <details>
 <summary><b>Emulator V6 (12.12–16.12)</b></summary>
@@ -208,7 +208,7 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 
 | What                                          | Where                                                                                                                                   |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Emulator build — Emulator V7** (2026-12-26) | `karos_local_release_2026-12-26.zip` ](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
+| **Emulator build — Emulator V7** (2026-12-26) | [`karos_local_release_v7.2.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
 | **Full game client**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
 
 ### 🚀 Quick Start
@@ -305,7 +305,7 @@ Buttons that the build itself adds to the game are labelled in Russian and may l
 
 > **Important after updating:** mobs give less EXP and fewer karats, and you run slower. V6 had multipliers of ×10, ×15 and ×2 by default — you can bring them back in the multipliers section of the F2 panel.
 
-Full list: [Emulator V7 release notes](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_V7).
+Full list: [Emulator V7 release notes](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7).
 
 <details>
 <summary><b>Emulator V6 (Dec 12–16)</b></summary>
