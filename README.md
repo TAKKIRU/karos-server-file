@@ -186,7 +186,6 @@
 
 ### 🚧 Чего пока нет
 
-- обмена вещами из рук в руки (вместо него — письма) и приглашения в гильдию;
 - арены, дуэлей, осады замков и войны коалиций;
 - действия примерно у 200 предметов — список в `docs/reference/items_not_working.md` внутри сборки.
 
@@ -371,7 +370,6 @@ You can also work by category, up to a given level: `/sell use 40`, `/dismantle 
 
 ### 🚧 Not available yet
 
-- hand-to-hand trading (send mail instead) and guild invitations;
 - arena, duels, castle sieges and coalition war;
 - about 200 items don't do anything yet — listed in `docs/reference/items_not_working.md` inside the build.
 
