@@ -25,7 +25,7 @@
 | Что                                             | Где                                                                                                                                     |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | **Сборка эмулятора — Emulator V7** (26.12.2026) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_V7) — `karos_local_release_2026-12-26.zip`         |
-| **Полный клиент игры**                          | [Google Drive]([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
+| **Полный клиент игры**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
 
 ### 🚀 Быстрый старт
 
@@ -209,7 +209,7 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 | What                                          | Where                                                                                                                                   |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | **Emulator build — Emulator V7** (2026-12-26) | [GitHub Releases](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_V7) — `karos_local_release_2026-12-26.zip`         |
-| **Full game client**                          | [Google Drive]([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
+| **Full game client**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
 
 ### 🚀 Quick Start
 
