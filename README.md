@@ -31,7 +31,7 @@
 
 1. Скачайте и распакуйте [полный клиент](https://drive.google.com/file/d/1QGLokO1nk4eHabpvHWCL2pi9TguWicWf/view?usp=sharing).
 2. Откройте архив сборки и скопируйте **содержимое** папки из него в папку клиента — туда, где лежит `AMo.exe`, с заменой файлов.
-3. Запустите **`Launcher.exe`**. Если он на английском, выберите в списке «Game language» значение **ru**: на русском клиенте доступно всё, на других языках — не всё (подробнее ниже, в разделе «Язык игры»).
+3. Запустите **`Launcher.exe`**. Язык игры выбирается там же, в списке «Язык игры» («Game language»).
 4. Нажмите **«Играть»**. Если на компьютере нет Python, лаунчер предложит его поставить.
 
 В первый раз лаунчер две-три минуты готовит клиент. Дальше он сам запускает сервер и игру, а при закрытии останавливает сервер.
@@ -88,23 +88,28 @@
 
 Клиент есть на 8 языках: **RU · EN · DE · ES · FR · PL · PT · TR**. Язык выбирается в лаунчере, в списке «Язык игры», при закрытой игре. Сообщения сервера и пульт F2 — на русском и английском.
 
-**Лучше всего играть на русском клиенте.** На других языках пока нет:
+С версии v7.3 клиент на всех языках одинаков: отличается только текст.
 
-- «Почтового голубя» — задания берутся и сдаются только рядом с персонажем;
-- стопок до 9999 и паков снаряжения;
-- таблиц заточки до +18;
-- входа на «Парящий остров» и в «Демоническую башню» в одиночку.
-
-Кнопки, которые добавила в игру сама сборка, тоже только на русском.
+Сервер пишет по-русски, если у того, кто его держит, русский клиент, иначе — по-английски. Если играете по сети, выберите у всех один язык.
 
 </details>
 
-### 🆕 Что нового — Emulator V7 (26.12.2026)
+### 🆕 Что нового в v7.3 (28.12.2026)
+
+- **С официального сервера:** «Катакомбы Вечности» и оружие 110 уровня, зимние задания, костюмы, коробки, снежинки и печати событий.
+- **Предел уровня — 120.** «Подарки новичка» — каждые 10 уровней, на 50 уровне — крылья на 14 дней.
+- **Опыт в отряде — как в оригинале:** получают все рядом, но каждый меньше, чем в одиночку, и тем меньше, чем больше разница уровней.
+- **Боссы:** здоровье и опыт из официальной базы и записей. Нео-боссов бьют командой.
+- **Чарование:** характеристики вещи можно закрепить замочком прямо в окне.
+- **Цены:** комиссионка — по лотам игроков оригинала, магазин GXP сильно подорожал: он теперь не дешевле рынка.
+- **Все восемь языков клиента одинаковы:** стопки, паки, «Почтовый голубь» и наши кнопки — не только на русском.
+
+### Что нового — Emulator V7 (26.12.2026)
 
 - **Вылеты:** игра больше не закрывается при открытии лавки бота, в магазине GXP, на комиссионке и при повторном входе.
 - **Игра с друзьями по сети** прямо из лаунчера, с регистрацией и паролем.
 - **Бой между игроками:** клавиша X включает режим PK, оба персонажа — не ниже 36 уровня. В городах у торговцев и в Бернео драться нельзя.
-- **Отряд:** опыт делится между товарищами, глава настраивает добычу, лечение и бафы действуют друг на друга. Боты в отряде тоже лечат и бафают.
+- **Отряд:** опыт за моба получают все, кто рядом, глава настраивает добычу, лечение и бафы действуют друг на друга. Боты в отряде тоже лечат и бафают.
 - **Письма другим игрокам** с вещами и каратами, личные сообщения.
 - **Крупный интерфейс:** размер окон и текста — в настройках игры, от 100 до 200 %.
 - **Добыча:** караты с каждого моба и обычно ещё две вещи. Если моба убил бот из вашего отряда, вы получаете и опыт, и добычу.
@@ -149,7 +154,7 @@
 | ⚔️ **Бой**                      | Формула урона сверена с трафиком оригинала (канонир, бродяга, паладин); вампиризм от каждого удара с суммированием; 16 аур паладина из таблиц клиента; флетта у всех классов, Флетта Инь +% ко всем характеристикам; **бой между игроками** (режим PK, мирные зоны из файлов клиента, ослабления навыков) |
 | 📈 **Прогресс**                | Оригинальная таблица опыта и очков навыков (недостающие очки начисляются при входе); оригинальная регенерация ОЗ/ОМ                                                                                                                                                                                       |
 | 🧙 **Классы**                  | «Развить класс» на всех ступенях у всех 8 классов (смена класса на 10 и 45 ур., ранги на 25/40 и 60/75); ОЗ всех классов по записям оригинала; смена имени персонажа                                                                                                                                      |
-| 💀 **Смерть и карма**          | −3–5% опыта без потери уровня; автоматические ангелы-хранители и капсулы; надгробная табличка; красная/фиолетовая карма: стражники атакуют, выпадение 1–2 предметов, «Земля казнённых»                                                                                                                    |
+| 💀 **Смерть и карма**          | −2–5% опыта без потери уровня; автоматические ангелы-хранители и капсулы; надгробная табличка; красная/фиолетовая карма: стражники атакуют, выпадение 1–2 предметов, «Земля казнённых»                                                                                                                    |
 | 👥 **Игра с друзьями**         | По сети из лаунчера или до пяти окон на одном компьютере; общие мобы на открытых картах; отряд до 5 человек с делением опыта, правилами добычи, лечением и бафами на товарищей; друзья, личные сообщения, письма с вещами                                                                                 |
 | 🤖 **Боты-игроки**             | Охота, отряд с игроком (бег следом, бой по цели, лечение и бафы), снаряжение среднего игрока, общая добыча в отряде, лавки в городах с товаром игроков оригинала                                                                                                                                          |
 | 💎 **Предметы**                | Заточка до +18 (защиты «+N» и защищённое чарование); чарование камнями древнего знания (слоты по заточке, крылья до 4, флетта до 5); перенос характеристик у ремесленника; совмещение и разделение PK-снаряжения; флеттоизделия до SS; костюмы и купоны с выбором опций; сетовые бонусы; паки снаряжения  |
@@ -214,7 +219,7 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 
 1. Download and extract the [full client](https://drive.google.com/file/d/1QGLokO1nk4eHabpvHWCL2pi9TguWicWf/view?usp=sharing).
 2. Open the build archive and copy the **contents** of the folder inside it into the client folder, next to `AMo.exe`. Agree to replace files.
-3. Run **`Launcher.exe`** and choose the game language. Everything works in the Russian client (**ru**); other languages lack some features (see "Game language" below).
+3. Run **`Launcher.exe`** and choose the game language.
 4. Press **Play**. If Python is missing, the launcher offers to install it.
 
 The first launch takes two or three minutes while the launcher prepares the client. After that it starts the server and the game by itself, and stops the server when you close it.
@@ -270,29 +275,34 @@ Press **"Open another window"** in the launcher, then "One more window". Up to f
 <details>
 <summary><b>🗣️ Game language</b></summary>
 
-The client comes in 8 languages: **RU · EN · DE · ES · FR · PL · PT · TR**. Choose one from the game language list in the launcher while the game is closed. Server messages and the F2 panel are in Russian and English; some panel labels are not translated yet.
+The client comes in 8 languages: **RU · EN · DE · ES · FR · PL · PT · TR**. Choose one from the game language list in the launcher while the game is closed. Server messages and the F2 panel are in Russian and English.
 
-**The Russian client is the most complete.** In other languages these are missing for now:
+Since v7.3 the client is the same in every language: only the text differs.
 
-- the Carrier Pigeon — quests are accepted and turned in only next to the NPC;
-- stacks up to 9999 and gear packs;
-- enchanting tables up to +18;
-- solo entry to the Floating Island and the Demonic Tower.
-
-Buttons that the build itself adds to the game are labelled in Russian and may look garbled in other languages.
+The server writes in Russian if the host uses the Russian client, and in English otherwise. If you play over the network, pick one language for everyone.
 
 </details>
 
-### 🆕 What's New — Emulator V7 (2026-12-26)
+### 🆕 What's New in v7.3 (2026-12-28)
+
+- **From the official server:** the Catacombs of Eternity, level 110 weapons, winter quests, costumes, boxes, event snowflakes and seals.
+- **The level cap is 120.** Newcomer gifts every 10 levels, with 14-day wings at level 50.
+- **Party EXP works as in the original:** everyone nearby gets it, but less than when playing solo, and the bigger the level gap, the less.
+- **Bosses:** health and EXP come from the official database and recordings. Neo bosses need a party.
+- **Enchanting:** lock item stats with a padlock right in the window.
+- **Prices:** the auction house follows the original's player listings, and the GXP shop costs much more: it is no longer cheaper than the market.
+- **All eight client languages are the same:** stacks, packs, the Carrier Pigeon and our buttons are no longer Russian-only.
+
+### What's New — Emulator V7 (2026-12-26)
 
 - **Crashes:** the game no longer closes when you open a bot's shop, use the GXP shop or the auction house, or log in again.
 - **Play with friends over the network** right from the launcher, with registration and a password.
 - **PvP:** press X for PK mode; both characters must be level 36 or higher. No fighting near town merchants or anywhere in Berneo.
-- **Party:** EXP is shared, the leader sets the loot rules, healing and buffs work on each other. Bots in your party heal and buff too.
+- **Party:** everyone nearby gets EXP for a mob, the leader sets the loot rules, healing and buffs work on each other. Bots in your party heal and buff too.
 - **Mail to other players** with items and karats, private messages.
 - **Larger interface:** choose the size of windows and text in the game settings, from 100 to 200%.
 - **Loot:** karats from every mob and usually two more items. If a bot in your party kills a mob, you get both EXP and loot.
-- **Quests from anywhere:** accept and turn in through the journal (L key) for a Carrier Pigeon (Russian client). High-level quests give all their EXP.
+- **Quests from anywhere:** accept and turn in through the journal (L key) for a Carrier Pigeon. High-level quests give all their EXP.
 - **Pets:** summon several at once and choose what they pick up.
 - **Enchanting:** damage and defense grow at every step up to +18.
 - **Bag:** items aren't lost when the bag is full; runes, skulls and gems stack, and jewelry from mobs goes into packs; the hammer can dismantle many items at once.
@@ -333,7 +343,7 @@ Earlier versions are on the [Releases](https://github.com/TAKKIRU/karos-server-f
 | ⚔️ **Combat**                | Damage formula verified against original traffic (Cannoneer, Vagabond, Paladin); per-hit life steal that stacks; 16 Paladin auras from client tables; Fletta for all classes, Yin Fletta +% to all stats; **PvP** (PK mode, safe zones from the client files, skill debuffs)                                         |
 | 📈 **Progression**          | Original EXP and skill point tables (missing points credited on login); original HP/MP regen                                                                                                                                                                                                                         |
 | 🧙 **Classes**              | "Advance class" at every tier for all 8 classes (class change at 10 and 45, ranks at 25/40 and 60/75); class HP from original records; character name change                                                                                                                                                         |
-| 💀 **Death & Karma**        | −3–5% EXP, no level loss; auto Guardian Angels and capsules; Gravestone; red/purple karma: guards attack, 1–2 item drops, Execution Grounds                                                                                                                                                                          |
+| 💀 **Death & Karma**        | −2–5% EXP, no level loss; auto Guardian Angels and capsules; Gravestone; red/purple karma: guards attack, 1–2 item drops, Execution Grounds                                                                                                                                                                          |
 | 👥 **Playing with friends** | Over the network from the launcher, or up to five windows on one computer; shared mobs on open maps; parties of up to 5 with EXP sharing, loot rules, healing and buffs on each other; friends, private messages, mail with items                                                                                    |
 | 🤖 **Player bots**          | Hunting, partying with you (following, attacking your target, healing and buffs), average-player gear, shared loot in a party, town shops stocked like the original players'                                                                                                                                         |
 | 💎 **Items**                | Enchanting up to +18 ("+N" protections and protected enchanting); Ancient Knowledge Stone enchanting (slots by refinement, wings up to 4, Fletta up to 5); attribute transfer at the Crafter; PK gear combining and splitting; Fletta items up to SS; costume coupons with option selection; set bonuses; gear packs |
