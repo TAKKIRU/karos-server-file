@@ -24,7 +24,7 @@
 
 | Что                                             | Где                                                                                                                                     |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Сборка эмулятора — Emulator V7** (26.12.2026) | [`karos_local_release_v7.2.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
+| **Сборка эмулятора — Emulator V7** (26.12.2026) | [`karos_local_release_v7.3.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
 | **Полный клиент игры**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
 
 ### 🚀 Быстрый старт
@@ -207,7 +207,7 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 
 | What                                          | Where                                                                                                                                   |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Emulator build — Emulator V7** (2026-12-26) | [`karos_local_release_v7.2.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
+| **Emulator build — Emulator V7** (2026-12-26) | [`karos_local_release_v7.3.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
 | **Full game client**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
 
 ### 🚀 Quick Start
