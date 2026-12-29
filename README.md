@@ -94,7 +94,11 @@
 
 </details>
 
-### 🆕 Что нового в v7.4 (30.12.2026)
+### 🆕 Что нового в v7.4.1 (30.12.2026)
+
+- **Игра по сети заработала:** друг снова может войти на ваш сервер. Обновиться нужно тому, кто подключается.
+
+### Что нового в v7.4 (30.12.2026)
 
 Большое обновление по наработкам игрока **Colovorod**.
 
@@ -299,7 +303,11 @@ The server writes in Russian if the host uses the Russian client, and in English
 
 </details>
 
-### 🆕 What's New in v7.4 (2026-12-30)
+### 🆕 What's New in v7.4.1 (2026-12-30)
+
+- **Online play works:** a friend can enter your server again. The player who connects needs this update.
+
+### What's New in v7.4 (2026-12-30)
 
 A big update based on the work of the player **Colovorod**.
 
