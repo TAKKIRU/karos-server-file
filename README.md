@@ -94,7 +94,17 @@
 
 </details>
 
-### 🆕 Что нового в v7.3.1 (29.12.2026)
+### 🆕 Что нового в v7.4 (30.12.2026)
+
+Большое обновление по наработкам игрока **Colovorod**.
+
+- **Боты-компаньоны:** дружат с вами, растут в уровне, носят переданные вещи, выбирают профессию и разговаривают в чате отряда.
+- **Гномофон:** Канонир-компаньон включает музыку в Бернео.
+- **Гильдию можно распустить** или передать другому магистру.
+- **Оружие Вечности чаруется,** добавлены костюмы Драконоборца.
+- **Не теряются** паки снаряжения, флетта и опыт из писем; после переноса снова видны боты и игроки.
+
+### Что нового в v7.3.1 (29.12.2026)
 
 - **Игра больше не зависает** на размерах интерфейса 112, 137, 162, 188 % и «Авто».
 - **Лавки ботов стоят в самих городах,** рядом с торговцами.
@@ -289,7 +299,17 @@ The server writes in Russian if the host uses the Russian client, and in English
 
 </details>
 
-### 🆕 What's New in v7.3.1 (2026-12-29)
+### 🆕 What's New in v7.4 (2026-12-30)
+
+A big update based on the work of the player **Colovorod**.
+
+- **Bot companions:** they befriend you, gain levels, wear the items you give them, choose a class and chat in party chat (Russian client).
+- **Gnomophone:** a Gunner companion plays music in Berneo.
+- **A guild can be disbanded** or handed over to another master.
+- **Eternity weapons can be enchanted;** Dragonslayer costumes added.
+- **No more lost** gear packs, fletta and experience from letters; bots and players are visible again after a teleport.
+
+### What's New in v7.3.1 (2026-12-29)
 
 - **The game no longer freezes** at interface sizes 112, 137, 162, 188% and Auto.
 - **Bot shops stand inside the towns,** next to the merchants.
