@@ -94,7 +94,13 @@
 
 </details>
 
-### 🆕 Что нового в v7.3 (28.12.2026)
+### 🆕 Что нового в v7.3.1 (29.12.2026)
+
+- **Игра больше не зависает** на размерах интерфейса 112, 137, 162, 188 % и «Авто».
+- **Лавки ботов стоят в самих городах,** рядом с торговцами.
+- **Боты больше не появляются под картой** и не проваливаются на мостах и лестницах.
+
+### Что нового в v7.3 (28.12.2026)
 
 - **С официального сервера:** «Катакомбы Вечности» и оружие 110 уровня, зимние задания, костюмы, коробки, снежинки и печати событий.
 - **Предел уровня — 120.** «Подарки новичка» — каждые 10 уровней, на 50 уровне — крылья на 14 дней.
@@ -283,7 +289,13 @@ The server writes in Russian if the host uses the Russian client, and in English
 
 </details>
 
-### 🆕 What's New in v7.3 (2026-12-28)
+### 🆕 What's New in v7.3.1 (2026-12-29)
+
+- **The game no longer freezes** at interface sizes 112, 137, 162, 188% and Auto.
+- **Bot shops stand inside the towns,** next to the merchants.
+- **Bots no longer appear under the map** and no longer sink into bridges and stairs.
+
+### What's New in v7.3 (2026-12-28)
 
 - **From the official server:** the Catacombs of Eternity, level 110 weapons, winter quests, costumes, boxes, event snowflakes and seals.
 - **The level cap is 120.** Newcomer gifts every 10 levels, with 14-day wings at level 50.
