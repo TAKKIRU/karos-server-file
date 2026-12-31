@@ -25,11 +25,11 @@
 | Что                                             | Где                                                                                                                                     |
 | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | **Сборка эмулятора — Emulator V7** (26.12.2026) | [`karos_local_release_v7.4.1.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
-| **Полный клиент игры**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
+| **Полный клиент игры**                          | https://drive.google.com/file/d/11TA29MQyTqfuSoF0cXQ0qB5RPxI1pR9N/view?usp=sharing |
 
 ### 🚀 Быстрый старт
 
-1. Скачайте и распакуйте [полный клиент](https://drive.google.com/file/d/1QGLokO1nk4eHabpvHWCL2pi9TguWicWf/view?usp=sharing).
+1. Скачайте и распакуйте [полный клиент] (https://drive.google.com/file/d/11TA29MQyTqfuSoF0cXQ0qB5RPxI1pR9N/view?usp=sharing).
 2. Откройте архив сборки и скопируйте **содержимое** папки из него в папку клиента — туда, где лежит `AMo.exe`, с заменой файлов.
 3. Запустите **`Launcher.exe`**. Язык игры выбирается там же, в списке «Язык игры» («Game language»).
 4. Нажмите **«Играть»**. Если на компьютере нет Python, лаунчер предложит его поставить.
@@ -233,11 +233,11 @@ Mechanics are rebuilt from **original server traffic captures**, **client data t
 | What                                          | Where                                                                                                                                   |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | **Emulator build — Emulator V7** (2026-12-26) | [`karos_local_release_v7.4.1.zip`](https://github.com/TAKKIRU/karos-server-file/releases/tag/Emulator_v7)        |
-| **Full game client**                          | ([local server_v7.zip - Google Диск](https://drive.google.com/file/d/1UHibILV3h10MqyMIM42oi1kblZYXVBGG/view?usp=sharing)) |
+| **Full game client**                          | https://drive.google.com/file/d/11TA29MQyTqfuSoF0cXQ0qB5RPxI1pR9N/view?usp=sharing |
 
 ### 🚀 Quick Start
 
-1. Download and extract the [full client](https://drive.google.com/file/d/1QGLokO1nk4eHabpvHWCL2pi9TguWicWf/view?usp=sharing).
+1. Download and extract the (https://drive.google.com/file/d/11TA29MQyTqfuSoF0cXQ0qB5RPxI1pR9N/view?usp=sharing).
 2. Open the build archive and copy the **contents** of the folder inside it into the client folder, next to `AMo.exe`. Agree to replace files.
 3. Run **`Launcher.exe`** and choose the game language.
 4. Press **Play**. If Python is missing, the launcher offers to install it.
